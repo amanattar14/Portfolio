@@ -291,7 +291,7 @@ function App() {
               <h3>
                 Bachelor of Business Administration (Computer Applications) — BBA (CA)
               </h3>
-              <p>P.D.E.A. Waghire College of Arts, Commerce &amp; Science</p>
+              <p>P.D.E.A. Shankarrao Bhelke of Arts, Commerce &amp; Science</p>
             </article>
 
             <article>
