@@ -242,7 +242,6 @@ function App() {
 
                   <div className="visual-title">
                     {project.name}
-                    <small>FULL-STACK WEB APPLICATION</small>
                   </div>
 
                   <div className="visual-lines">
